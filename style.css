@@ -18,3 +18,33 @@
 @media(max-width:1020px){.hero .eyebrow{font-size:11px}.support-card{padding:23px}.support-card p{font-size:16px}}
 @media(max-width:720px){:root{scroll-padding-top:105px}.hero .eyebrow{font-size:10px}.story-card{min-height:285px}.story-card p{font-size:15px}.story-time{font-size:12px}.age-control>span{font-size:13px}.support-card{padding:27px}.support-card p{font-size:16px}.hero-note{font-size:13px}}
 @media(max-width:370px){.hero .eyebrow{font-size:9px}.story-card{min-height:220px}}
+
+
+/* Language controls keep the privacy button reachable on small screens. */
+.header-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.language-switch{display:flex;gap:2px;padding:4px;background:#ece9f4;border:1px solid #ddd6ed;border-radius:28px}
+.language-switch button{min-height:35px;padding:8px 12px;border:0;border-radius:22px;background:transparent;font-size:14px;white-space:nowrap}
+.language-switch button[aria-pressed=true]{background:var(--navy);color:white}
+.language-switch button:hover:not([aria-pressed=true]){background:#e0daee}
+html[lang=kk] .flower b{font-size:43px;letter-spacing:-2px}
+html[lang=kk] .hero h1{font-size:clamp(42px,4.5vw,64px)}
+html[lang=kk] .hero .eyebrow{line-height:1.7}
+.hero-copy,.section-top>div,.compass-copy,.compass-card{min-width:0}
+.player-top{align-items:flex-start}.close-player{flex-shrink:0}
+@media(max-width:1120px){.header nav{display:none}.header{height:105px}}
+@media(max-width:720px){
+ .header{height:auto;min-height:115px;display:grid;grid-template-columns:1fr auto;gap:10px;padding-top:12px;padding-bottom:10px}
+ .header>.brand{grid-column:1;grid-row:1}.header-actions{display:contents}
+ .language-switch{grid-column:2;grid-row:1}.language-switch button{font-size:13px;padding:7px 10px;min-height:33px}
+ .exit-button{grid-column:1/-1;grid-row:2;justify-content:center;min-height:33px;padding:8px 14px;font-size:13px}
+ :root{scroll-padding-top:135px}
+ html[lang=kk] .hero h1{font-size:clamp(37px,9.7vw,61px);letter-spacing:-2px}
+ html[lang=kk] .hero .eyebrow{font-size:10px;letter-spacing:.5px}
+ .hero .eyebrow .mini-flower{flex-shrink:0}.role-row button{font-size:14px}
+ .progress-text{gap:12px;line-height:1.5}.progress-text>span:last-child{text-align:right}
+ .compass-card .choices{grid-template-columns:1fr 1fr}.compass-card .choice{overflow-wrap:anywhere}
+ .player-top .eyebrow{max-width:60%;line-height:1.6}
+ .principles p{font-size:14px}.story-tag{font-size:11px}
+}
+@media(max-width:370px){.header .brand{font-size:16px}.brand-mark{font-size:32px}.language-switch button{padding:7px 8px;font-size:12px}}
+@media print{.header-actions{display:none!important}}
